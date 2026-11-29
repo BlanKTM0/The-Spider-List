@@ -6,7 +6,12 @@
     "verifier": "BlanKTM",
     "verification": "https://youtu.be/vJP8pT5acYQ?si=DnbtaKEKd75kiAwb",
     "percentToQualify": "100",
-    "password": "?/100",
+    "password": "49/100",
     "records": [
+        {
+           "user": "k1nglert",
+           "percent": 100,
+           "hz": 1000
+        }
     ]
 }
