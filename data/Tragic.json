@@ -62,6 +62,11 @@
            "user": "Silly Goober",
            "percent": 100,
            "hz": 18000
+        },
+        {
+            "user": "Elmeixs",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }
