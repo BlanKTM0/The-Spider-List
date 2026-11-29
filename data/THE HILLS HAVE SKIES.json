@@ -6,7 +6,7 @@
     "verifier": "Lonhi",
     "verification": "https://youtu.be/QWA9QSH6Nwk",
     "percentToQualify": "100",
-    "password": "?/100",
+    "password": "100/100",
     "records": [
         {
           "user": "TODO9999",
@@ -22,6 +22,11 @@
             "user": "kylelikesvr",
             "percent": 100,
             "hz": 240
+        },
+        {
+           "user": "k1nglert",
+           "percent": 100,
+           "hz": 1000
         }
     ]
 }
