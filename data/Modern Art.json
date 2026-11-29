@@ -6,7 +6,12 @@
     "verifier": "JoeBeSlow",
     "verification": "https://youtu.be/rMBS0RZNPxg",
     "percentToQualify": "100",
-    "password": "?/100",
+    "password": "46/100",
     "records": [
+        {
+           "user": "k1nglert",
+           "percent": 100,
+           "hz": 1000
+        }
     ]
 }
