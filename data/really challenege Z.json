@@ -6,7 +6,12 @@
     "verifier": "Lonhi",
     "verification": "https://youtu.be/oRatjZo3O5k",
     "percentToQualify": "100",
-    "password": "?/100",
+    "password": "41/100",
     "records": [
+        {
+           "user": "k1nglert",
+           "percent": 100,
+           "hz": 1000
+        }
     ]
 }
