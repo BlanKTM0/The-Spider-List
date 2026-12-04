@@ -2,7 +2,7 @@
     "name": "BlanKTM Demise Pack",
     "difficulty": "Sapphire",
     "thumbnail": "/assets/packs thumbnails/BlanKTM Demise pack.png",
-    "gradient": "linear-gradient(0deg, #2962FF, #08004F)",
+    "gradient": "linear-gradient(0deg, #2979FF, #09005C)",
     "levels": [
         {
             "name": "Marianas Trench",
