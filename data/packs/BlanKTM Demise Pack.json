@@ -1,0 +1,29 @@
+{
+    "name": "BlanKTM Demise Pack",
+    "difficulty": "Sapphire",
+    "thumbnail": "/assets/packs thumbnails/beginner.jpg",
+    "gradient": "linear-gradient(0deg, #2962FF, #08004F)",
+    "levels": [
+        {
+            "name": "Marianas Trench",
+            "creator": "BlanKTM",
+            "id": 109639052,
+            "points": 167.016,
+            "thumbnail": null
+        },
+        {
+            "name": "abandoned abiogenics",
+            "creator": "nSlided, zLithium, Aelaexaendaer, kogut11, max528XDX, BlanKTM",
+            "id": 123953555,
+            "points": 175.003,
+            "thumbnail": null
+        },
+        {
+            "name": "TAXIDERMY",
+            "creator": "BlanKTM",
+            "id": 149837125,
+            "points": 200,
+            "thumbnail": null
+        },
+    ]
+}
