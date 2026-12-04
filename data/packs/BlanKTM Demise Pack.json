@@ -1,7 +1,7 @@
 {
     "name": "BlanKTM Demise Pack",
     "difficulty": "Sapphire",
-    "thumbnail": "/assets/packs thumbnails/beginner.jpg",
+    "thumbnail": "/assets/packs thumbnails/BlanKTM Demise pack.png",
     "gradient": "linear-gradient(0deg, #2962FF, #08004F)",
     "levels": [
         {
@@ -24,6 +24,6 @@
             "id": 149837125,
             "points": 200,
             "thumbnail": null
-        },
+        }
     ]
 }
