@@ -167,10 +167,6 @@ export async function fetchLeaderboard() {
                     ? pack.levels
                     : [];
 
-                if (packLevels.length === 0) {
-                    return false;
-                }
-
                 return packLevels.every((packLevel) => {
                     const level = levelsById.get(String(packLevel.id));
 
@@ -180,15 +176,15 @@ export async function fetchLeaderboard() {
 
                     const levelName = level.name.toLowerCase();
 
-                        return (
-                            scores.completed.some(
-                                (entry) => entry.level.toLowerCase() === levelName
-                            ) ||
-                            scores.verified.some(
-                                (entry) => entry.level.toLowerCase() === levelName
-                            )
-                        );
-                    });
+                    return (
+                        scores.completed.some(
+                            (entry) => entry.level.toLowerCase() === levelName
+                        ) ||
+                        scores.verified.some(
+                            (entry) => entry.level.toLowerCase() === levelName
+                        )
+                    );
+                });
             })
             .map((pack) => {
                 const basePoints = pack.levels.reduce(
@@ -204,27 +200,27 @@ export async function fetchLeaderboard() {
             });
     });
 
-// Wrap in extra Object containing the user and total score
-const res = Object.entries(scoreMap).map(([user, scores]) => {
-    const { verified, completed, progressed, packsCompleted } = scores;
+    // Wrap in extra Object containing the user and total score
+    const res = Object.entries(scoreMap).map(([user, scores]) => {
+        const { verified, completed, progressed, packsCompleted } = scores;
 
-    const levelTotal = [verified, completed, progressed]
-        .flat()
-        .reduce((prev, cur) => prev + cur.score, 0);
+        const levelTotal = [verified, completed, progressed]
+            .flat()
+            .reduce((prev, cur) => prev + cur.score, 0);
 
-    const packBonus = packsCompleted.reduce(
-        (prev, pack) => prev + pack.bonus,
-        0
-    );
+        const packBonus = packsCompleted.reduce(
+            (prev, pack) => prev + pack.bonus,
+            0
+        );
 
-    const total = levelTotal + packBonus;
+        const total = levelTotal + packBonus;
 
-    return {
-        user,
-        total: round(total),
-        ...scores,
-    };
-});
+        return {
+            user,
+            total: round(total),
+            ...scores,
+        };
+    });
 
     // Sort by total score
     return [res.sort((a, b) => b.total - a.total), errs];
