@@ -1,0 +1,29 @@
+{
+    "name": "Hate yourself Pack",
+    "difficulty": "Sapphire",
+    "thumbnail": "/assets/packs thumbnails/Hate yourself Pack.png",
+    "gradient": "linear-gradient(0deg, #2979FF, #09005C)",
+    "levels": [
+        {
+            "name": "OneSpiderToRemember",
+            "creator": "max528XDX",
+            "id": 110019658,
+            "points": 128.16,
+            "thumbnail": null
+        },
+        {
+            "name": "Innominado",
+            "creator": "Aelaexaendaer",
+            "id": 114846897,
+            "points": 130.26,
+            "thumbnail": null
+        },
+        {
+            "name": "Silent Angst",
+            "creator": "Aelaexaendaer",
+            "id": 111360935,
+            "points": 132.46,
+            "thumbnail": null
+        }
+    ]
+}
