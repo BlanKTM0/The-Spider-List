@@ -72,8 +72,16 @@
 .page-leaderboard .player {
     display: flex;
     flex-direction: column;
-    gap: 2rem;
-    padding-right: 2rem;
+    gap: 1.3rem;
+    padding: 1rem 2rem 2rem 0;
+    margin-top: 2rem;
+}
+
+.page-leaderboard .player-sections {
+    display: flex;
+    flex-direction: column;
+    gap: 2.2rem;
+    margin-top: 2rem;
 }
 .page-leaderboard .player .table {
     table-layout: fixed;
@@ -94,8 +102,4 @@
 }
 .page-leaderboard .player .table a:hover {
     text-decoration: underline;
-}
-
-.page-leaderboard .player {
-    margin-top: 2rem;
 }
