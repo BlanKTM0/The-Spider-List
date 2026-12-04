@@ -1,0 +1,26 @@
+{
+    "name": "Party Pack",
+    "difficulty": "Jumper",
+    "thumbnail": "/assets/packs thumbnails/Party Pack.png",
+    "gradient": "linear-gradient(0deg, #FF8FAB, #B83280)",
+    "levels": [
+        {
+            "name": "Thats a Real Party",
+            "creator": "Gainia",
+            "id": 109888343,
+            "points": 21.11
+        },
+        {
+            "name": "Party in the TSCL",
+            "creator": "APurpleSpider",
+            "id": 151148915,
+            "points": 36.74
+        },
+        {
+            "name": "Spider Party",
+            "creator": "Evenshappen",
+            "id": 114889433,
+            "points": 62.47
+        }
+    ]
+}

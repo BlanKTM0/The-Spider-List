@@ -1,0 +1,29 @@
+{
+    "name": "Former Top 1 Pack",
+    "difficulty": "Sapphire",
+    "thumbnail": "/assets/packs thumbnails/beginner.jpg",
+    "gradient": "linear-gradient(0deg, #2962FF, #08004F)",
+    "levels": [
+        {
+            "name": "Encroaching Light",
+            "creator": "BlanKTM",
+            "id": 108862286,
+            "points": 142.571,
+            "thumbnail": null
+        },
+        {
+            "name": "Marianas Trench",
+            "creator": "BlanKTM",
+            "id": 109639052,
+            "points": 167.016,
+            "thumbnail": null
+        },
+        {
+            "name": "abandoned abiogenics",
+            "creator": "nSlided, zLithium, Aelaexaendaer, kogut11, max528XDX, BlanKTM",
+            "id": 123953555,
+            "points": 175.003,
+            "thumbnail": null
+        }
+    ]
+}

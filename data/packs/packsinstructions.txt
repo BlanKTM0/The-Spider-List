@@ -1,0 +1,25 @@
+For Sapphire tier packs: linear-gradient(0deg, #2979FF, #09005C)
+For Atrax tier packs: linear-gradient(0deg, #FF1744, #71002D)
+For Goliath tier packs: linear-gradient(0deg, #FFA000, #E65100)
+For Orbweaver tier packs: linear-gradient(0deg, #A8FF00, #00A83B)
+For Jumper tier packs: linear-gradient(0deg, #FF8FAB, #B83280)
+
+For the packs themselves:
+
+{
+    "name": "",
+    "difficulty": "",
+    "thumbnail": "",
+    "gradient": "",
+    "levels": [
+        {
+            "name": "",
+            "creator": "",
+            "id": ,
+            "points": 
+        }
+    ]
+}
+
+Create packname.json
+Put data in, then add to _packs.json

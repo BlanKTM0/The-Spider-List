@@ -1,0 +1,26 @@
+{
+    "name": "PAIN Pack",
+    "difficulty": "Orbweaver",
+    "thumbnail": "/assets/packs thumbnails/PAIN pack.png",
+    "gradient": "linear-gradient(0deg, #A8FF00, #00A83B)",
+    "levels": [
+        {
+            "name": "broken teeth",
+            "creator": "Evenshappen",
+            "id": 114956672,
+            "points": 55.03
+        },
+        {
+            "name": "SPIDERSADOMASOCHISM",
+            "creator": "EndGrain",
+            "id": 109017193,
+            "points": 65.62
+        },
+        {
+            "name": "Crawling Through Ice",
+            "creator": "andrewww",
+            "id": 146665149,
+            "points": 89.59
+        }
+    ]
+}

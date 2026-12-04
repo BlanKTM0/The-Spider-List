@@ -1,0 +1,280 @@
+
+.page-packs {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 18rem;
+    gap: 2rem;
+    align-items: start;
+    overflow: hidden;
+    height: 100%;
+}
+
+.page-packs .packs-shell {
+    width: min(64rem, calc(100% - 3rem));
+    margin-left: 1.5rem;
+    margin-right: auto;
+    padding: 2.5rem 0;
+    max-height: 100%;
+    overflow-y: auto;
+}
+
+.page-packs .packs-header {
+    margin-bottom: 2rem;
+}
+
+.page-packs .packs-header h1 {
+    margin-bottom: 1.5rem;
+}
+
+.page-packs .packs-header p {
+    opacity: 0.65;
+}
+
+.page-packs .packs-message {
+    padding: 1.5rem;
+    text-align: center;
+    opacity: 0.75;
+}
+
+.page-packs .packs-errors {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.page-packs .packs-errors p {
+    padding: 0.75rem 1rem;
+    background-color: var(--color-error);
+    color: var(--color-on-error);
+    border-radius: 0.5rem;
+}
+
+.page-packs .pack-card {
+    border: 1px solid rgba(127, 127, 127, 0.35);
+    border-radius: 0.5rem;
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+
+.page-packs .pack-toggle {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    width: 100%;
+    min-height: 9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.25rem;
+    border: none;
+    background: var(--color-background);
+    color: var(--color-on-background);
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 100ms ease;
+}
+
+.page-packs .pack-toggle:hover {
+    background: var(--color-background-hover);
+    color: var(--color-on-background-hover);
+}
+
+.page-packs .pack-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.page-packs .pack-heading h2 {
+    font-size: 1.25rem;
+}
+
+.page-packs .pack-heading h2 {
+    text-shadow:
+        0 2px 3px rgba(0, 0, 0, 0.35),
+        0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.page-packs .pack-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    font-size: 0.85rem;
+    opacity: 0.85;
+}
+
+.page-packs .pack-chevron {
+    font-size: 1.75rem;
+    line-height: 1;
+    font-weight: 500;
+}
+
+.page-packs .pack-levels {
+    border-top: 1px solid rgba(127, 127, 127, 0.35);
+}
+
+.page-packs .pack-level {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.85rem 1.25rem;
+    border-bottom: 1px solid rgba(127, 127, 127, 0.2);
+}
+
+.page-packs .pack-level:last-child {
+    border-bottom: none;
+}
+
+.page-packs .pack-rank {
+    min-width: 3.5rem;
+    margin-right: 0.5rem;
+}
+
+.page-packs .pack-thumbnail {
+    position: absolute;
+    top: 0;
+    left: auto;
+    right: 0;
+    width: 55%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%);
+    z-index: -1;
+}
+
+.page-packs .pack-level-info {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.page-packs .pack-level-info strong {
+    overflow-wrap: anywhere;
+}
+
+.page-packs .pack-level-info span {
+    font-size: 0.8rem;
+    opacity: 0.6;
+}
+
+.page-packs .pack-points {
+    white-space: nowrap;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.page-packs .pack-empty {
+    padding: 1.25rem;
+    opacity: 0.6;
+}
+
+@media screen and (max-width: 600px) {
+    .page-packs .packs-shell {
+        width: calc(100% - 2rem);
+        padding: 1.5rem 0;
+    }
+
+    .page-packs .pack-level {
+        gap: 0.6rem;
+        padding-inline: 0.75rem;
+    }
+
+    .page-packs {
+    grid-template-columns: minmax(0, 1fr);
+    }
+
+    .page-packs .packs-meta-container {
+    padding: 0 1rem 1.5rem;
+    }
+}
+
+.page-packs .packs-shell {
+    zoom: 0.97;
+}
+
+.page-packs .packs-shell {
+    font-family: "Lexend Deca", sans-serif;
+}
+
+.page-packs .packs-shell {
+    width: 100%;
+    min-width: 0;
+    margin-left: 1.1rem;
+    margin-right: 0;
+}
+
+.page-packs .packs-meta-container {
+    height: 100%;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 2.5rem 1.5rem 2.5rem 0;
+}
+
+.page-packs .packs-meta {
+    position: static;
+}
+
+.page-packs .packs-meta {
+    position: sticky;
+    top: 2rem;
+}
+
+.page-packs .packs-meta h3 {
+    margin-bottom: 0.75rem;
+}
+
+.page-packs .packs-meta p {
+    opacity: 1;
+    line-height: 1.5;
+}
+
+.page-packs .packs-shell {
+    max-height: 100%;
+    overflow-y: auto;
+    padding-right: 1rem;
+}
+
+.page-packs .packs-meta hr {
+    border: none;
+    height: 2px;
+    background: var(--color-on-background);
+    opacity: 1;
+    margin: 1rem 0;
+}
+
+.page-packs .pack-toggle {
+    box-shadow: inset 0 -20px 35px rgba(0, 0, 0, 0.12);
+        text-shadow:
+        0 2px 3px rgba(0, 0, 0, 0.35),
+        0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Pack expand animation */
+.pack-expand-enter-active,
+.pack-expand-leave-active {
+    display: grid;
+    grid-template-rows: 1fr;
+    transition:
+        grid-template-rows 350ms ease,
+        opacity 250ms ease;
+    opacity: 1;
+}
+
+.pack-expand-enter-from,
+.pack-expand-leave-to {
+    grid-template-rows: 0fr;
+    opacity: 0;
+}
+
+.pack-expand-enter-active > div,
+.pack-expand-leave-active > div {
+    min-height: 0;
+    overflow: hidden;
+}

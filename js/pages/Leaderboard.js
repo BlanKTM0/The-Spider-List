@@ -41,53 +41,69 @@ export default {
                         </tr>
                     </table>
                 </div>
-                <div class="player-container">
-                    <div class="player">
-                        <h1>#{{ selected + 1 }} {{ entry.user }}</h1>
-                        <h3>{{ entry.total }}</h3>
-                        <h2 v-if="entry.verified.length > 0">Verified ({{ entry.verified.length}})</h2>
-                        <table class="table">
-                            <tr v-for="score in entry.verified">
-                                <td class="rank">
-                                    <p>#{{ score.rank }}</p>
-                                </td>
-                                <td class="level">
-                                    <a class="type-label-lg" target="_blank" :href="score.link">{{ score.level }}</a>
-                                </td>
-                                <td class="score">
-                                    <p>+{{ localize(score.score) }}</p>
-                                </td>
-                            </tr>
-                        </table>
-                        <h2 v-if="entry.completed.length > 0">Completed ({{ entry.completed.length }})</h2>
-                        <table class="table">
-                            <tr v-for="score in entry.completed">
-                                <td class="rank">
-                                    <p>#{{ score.rank }}</p>
-                                </td>
-                                <td class="level">
-                                    <a class="type-label-lg" target="_blank" :href="score.link">{{ score.level }}</a>
-                                </td>
-                                <td class="score">
-                                    <p>+{{ localize(score.score) }}</p>
-                                </td>
-                            </tr>
-                        </table>
-                        <h2 v-if="entry.progressed.length > 0">Progressed ({{entry.progressed.length}})</h2>
-                        <table class="table">
-                            <tr v-for="score in entry.progressed">
-                                <td class="rank">
-                                    <p>#{{ score.rank }}</p>
-                                </td>
-                                <td class="level">
-                                    <a class="type-label-lg" target="_blank" :href="score.link">{{ score.percent }}% {{ score.level }}</a>
-                                </td>
-                                <td class="score">
-                                    <p>+{{ localize(score.score) }}</p>
-                                </td>
-                            </tr>
-                        </table>
-                    </div>
+<div class="player">
+    <h1>#{{ selected + 1 }} {{ entry.user }}</h1>
+    <h3>{{ entry.total }}</h3>
+
+    <h2 v-if="entry.packsCompleted.length > 0">
+        Packs Completed ({{ entry.packsCompleted.length }})
+    </h2>
+    <table class="table">
+        <tr v-for="pack in entry.packsCompleted" :key="pack.id">
+            <td class="level">
+                <span class="type-label-lg">{{ pack.name }}</span>
+            </td>
+            <td class="score">
+                <p>(+{{ localize(pack.bonus) }})</p>
+            </td>
+        </tr>
+    </table>
+
+    <h2 v-if="entry.verified.length > 0">Verified ({{ entry.verified.length}})</h2>
+    <table class="table">
+        <tr v-for="score in entry.verified">
+            <td class="rank">
+                <p>#{{ score.rank }}</p>
+            </td>
+            <td class="level">
+                <a class="type-label-lg" target="_blank" :href="score.link">{{ score.level }}</a>
+            </td>
+            <td class="score">
+                <p>+{{ localize(score.score) }}</p>
+            </td>
+        </tr>
+    </table>
+
+    <h2 v-if="entry.completed.length > 0">Completed ({{ entry.completed.length }})</h2>
+    <table class="table">
+        <tr v-for="score in entry.completed">
+            <td class="rank">
+                <p>#{{ score.rank }}</p>
+            </td>
+            <td class="level">
+                <a class="type-label-lg" target="_blank" :href="score.link">{{ score.level }}</a>
+            </td>
+            <td class="score">
+                <p>+{{ localize(score.score) }}</p>
+            </td>
+        </tr>
+    </table>
+
+    <h2 v-if="entry.progressed.length > 0">Progressed ({{entry.progressed.length}})</h2>
+    <table class="table">
+        <tr v-for="score in entry.progressed">
+            <td class="rank">
+                <p>#{{ score.rank }}</p>
+            </td>
+            <td class="level">
+                <a class="type-label-lg" target="_blank" :href="score.link">{{ score.percent }}% {{ score.level }}</a>
+            </td>
+            <td class="score">
+                <p>+{{ localize(score.score) }}</p>
+            </td>
+        </tr>
+    </table>
+</div>
                 </div>
             </div>
         </main>

@@ -1,0 +1,26 @@
+{
+    "name": "Not a Spider? Pack",
+    "difficulty": "Jumper",
+    "thumbnail": "/assets/packs thumbnails/Not a spider pack.png",
+    "gradient": "linear-gradient(0deg, #FF8FAB, #B83280)",
+    "levels": [
+        {
+            "name": "Funny Fox",
+            "creator": "Shroomber",
+            "id": 110733944,
+            "points": 22.69
+        },
+        {
+            "name": "California Grills",
+            "creator": "Lonhi",
+            "id": 151179869,
+            "points": 24.82
+        },
+        {
+            "name": "The lab rat",
+            "creator": "Tanner GD",
+            "id": 149971665,
+            "points": 46.13
+        }
+    ]
+}

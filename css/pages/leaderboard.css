@@ -22,10 +22,14 @@
     background-color: var(--color-error);
     color: var(--color-on-error);
 }
-.page-leaderboard .board-container,
-.page-leaderboard .player-container {
+.page-leaderboard .board-container {
     grid-row: 2;
     padding-block: 2rem;
+}
+
+.page-leaderboard .player-container {
+    grid-row: 2;
+    padding: 3rem 0 2rem;
 }
 .page-leaderboard .board-container {
     padding-inline: 1rem;
@@ -90,4 +94,8 @@
 }
 .page-leaderboard .player .table a:hover {
     text-decoration: underline;
+}
+
+.page-leaderboard .player {
+    margin-top: 2rem;
 }

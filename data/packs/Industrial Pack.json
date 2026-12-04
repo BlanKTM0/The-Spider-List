@@ -1,0 +1,28 @@
+{
+    "name": "Industrial Pack",
+    "difficulty": "Goliath",
+    "thumbnail": "/assets/packs thumbnails/Industrial Pack.png",
+    "gradient": "linear-gradient(0deg, #FFA000, #E65100)",
+    "levels": [
+        {
+            "name": "the factorey",
+            "creator": "Evenshappen",
+            "id": 150480892,
+            "points": 84.39
+        },
+        {
+            "name": "Whirligig",
+            "creator": "Evenshappen",
+            "id": 152346053,
+            "points": 88.52
+        },
+        {
+            "name": "SPIDERMACHINE",
+            "creator": "andrewww",
+            "id": 151302310,
+            "points": 101.27
+
+
+        }
+    ]
+}

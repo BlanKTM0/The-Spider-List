@@ -51,6 +51,7 @@ export async function fetchLeaderboard() {
 
     const scoreMap = {};
     const errs = [];
+
     list.forEach(([level, err], rank) => {
         if (err) {
             errs.push(err);
@@ -61,12 +62,16 @@ export async function fetchLeaderboard() {
         const verifier = Object.keys(scoreMap).find(
             (u) => u.toLowerCase() === level.verifier.toLowerCase(),
         ) || level.verifier;
+
         scoreMap[verifier] ??= {
             verified: [],
             completed: [],
             progressed: [],
+            packsCompleted: [],
         };
+
         const { verified } = scoreMap[verifier];
+
         verified.push({
             rank: rank + 1,
             level: level.name,
@@ -79,12 +84,16 @@ export async function fetchLeaderboard() {
             const user = Object.keys(scoreMap).find(
                 (u) => u.toLowerCase() === record.user.toLowerCase(),
             ) || record.user;
+
             scoreMap[user] ??= {
                 verified: [],
                 completed: [],
                 progressed: [],
+                packsCompleted: [],
             };
+
             const { completed, progressed } = scoreMap[user];
+
             if (record.percent === 100) {
                 completed.push({
                     rank: rank + 1,
@@ -105,9 +114,95 @@ export async function fetchLeaderboard() {
         });
     });
 
+    // Load packs
+    let packs = [];
+
+    try {
+        const response = await fetch(`${dir}/packs/_packs.json`);
+
+        if (!response.ok) {
+            throw new Error('Could not load packs index.');
+        }
+
+        const packIds = await response.json();
+
+        packs = (await Promise.all(
+            packIds.map(async (id) => {
+                try {
+                    const response = await fetch(
+                        `${dir}/packs/${encodeURIComponent(id)}.json`
+                    );
+
+                    if (!response.ok) {
+                        throw new Error('Pack file not found.');
+                    }
+
+                    return {
+                        ...(await response.json()),
+                        id,
+                    };
+                } catch (error) {
+                    console.error(`Failed to load pack: ${id}`, error);
+                    return null;
+                }
+            })
+        )).filter(Boolean);
+
+    } catch (error) {
+        console.error('Failed to load packs:', error);
+    }
+
+    // Match pack levels with the actual levels in the list
+    const levelsById = new Map(
+        list
+            .filter(([level]) => level)
+            .map(([level]) => [String(level.id), level])
+    );
+
+    // Check completed packs for each player
+    Object.entries(scoreMap).forEach(([user, scores]) => {
+        scores.packsCompleted = packs
+            .filter((pack) => {
+                const packLevels = Array.isArray(pack.levels)
+                    ? pack.levels
+                    : [];
+
+                if (packLevels.length === 0) {
+                    return false;
+                }
+
+                return packLevels.every((packLevel) => {
+                    const level = levelsById.get(String(packLevel.id));
+
+                    if (!level) {
+                        return false;
+                    }
+
+                    return level.records.some(
+                        (record) =>
+                            record.user.toLowerCase() === user.toLowerCase() &&
+                            Number(record.percent) === 100
+                    );
+                });
+            })
+            .map((pack) => {
+                const basePoints = pack.levels.reduce(
+                    (total, level) => total + (Number(level.points) || 0),
+                    0
+                );
+
+                return {
+                    id: pack.id,
+                    name: pack.name || pack.id,
+                    bonus: round(basePoints * 0.20),
+                };
+            });
+    });
+
     // Wrap in extra Object containing the user and total score
     const res = Object.entries(scoreMap).map(([user, scores]) => {
         const { verified, completed, progressed } = scores;
+
         const total = [verified, completed, progressed]
             .flat()
             .reduce((prev, cur) => prev + cur.score, 0);

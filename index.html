@@ -17,6 +17,7 @@
         <link rel="stylesheet" type="text/css" href="/css/typography.css" />
         <link rel="stylesheet" type="text/css" href="/css/main.css" />
         <link rel="stylesheet" type="text/css" href="/css/pages/list.css" />
+        <link rel="stylesheet" type="text/css" href="/css/pages/packs.css" />
         <link
             rel="stylesheet"
             type="text/css"
@@ -38,7 +39,7 @@
         <header :class="{ dark: store.dark }">
             <div class="logo">
                 <h2>TSCL</h2>
-                <p>v1.0.0</p>
+                <p>v1.1.0</p>
             </div>
             <nav class="nav">
                 <router-link class="nav__tab" to="/">
@@ -50,6 +51,9 @@
                 <router-link class="nav__tab" to="/roulette">
                     <span class="type-label-lg">Roulette</span>
                 </router-link>
+                <router-link class="nav__tab" to="/packs">
+                    <span class="type-label-lg">Packs</span>
+                </router-link>
                 <div class="nav__actions">
                     <button
                         class="nav__icon"
@@ -60,6 +64,16 @@
                             alt=""
                         />
                     </button>
+                    <label class="nav__icon nav__color-picker" title="Change accent color">
+                        <img src="/assets/color.svg" alt="Change accent color" />
+
+                        <input
+                            type="color"
+                            :value="store.accent"
+                            @input="store.setAccent($event.target.value)"
+                            aria-label="Choose accent color"
+                        />
+                    </label>
                     <!-- Replace the '#' with your discord server's invite-->
                     <a class="nav__icon" href="https://discord.gg/fPAs4TCFB9">
                         <img src="/assets/discord.svg" alt="Discord Logo" />

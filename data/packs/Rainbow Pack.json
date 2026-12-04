@@ -1,0 +1,38 @@
+{
+    "name": "Rainbow Pack",
+    "difficulty": "Orbweaver",
+    "thumbnail": "/assets/packs thumbnails/Rainbow pack.png",
+    "gradient": "linear-gradient(0deg, #A8FF00, #00A83B)",
+    "levels": [
+        {
+            "name": "kiwi spider",
+            "creator": "Therealfive",
+            "id": 109274081,
+            "points": 17.51
+        },
+        {
+            "name": "Party in the TSCL",
+            "creator": "APurpleSpider",
+            "id": 151148915,
+            "points": 36.74
+        },
+        {
+            "name": "Sodium Phosphorate",
+            "creator": "APurpleSpider",
+            "id": 150513222,
+            "points": 38.56
+        },
+        {
+            "name": "LSD LANE",
+            "creator": "BlanKTM",
+            "id": 109760598,
+            "points": 61.70
+        },
+        {
+            "name": "Spectrum Spider",
+            "creator": "JoeBeSlow",
+            "id": 110542741,
+            "points": 64.03
+        }
+    ]
+}

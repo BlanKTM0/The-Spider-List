@@ -1,0 +1,26 @@
+{
+    "name": "Nonsense Pack",
+    "difficulty": "Atrax",
+    "thumbnail": "/assets/packs thumbnails/Nonsense pack.png",
+    "gradient": "linear-gradient(0deg, #FF1744, #71002D)",
+    "levels": [
+        {
+            "name": "crazy",
+            "creator": "kogut11",
+            "id": 109957848,
+            "points": 118.83
+        },
+        {
+            "name": "Spooder v3",
+            "creator": "max528XDX",
+            "id": 110100783,
+            "points": 112.38
+        },
+        {
+            "name": "spikes x",
+            "creator": "Tanner GD",
+            "id": 149985302,
+            "points": 82.40
+        }
+    ]
+}

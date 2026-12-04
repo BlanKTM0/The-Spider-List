@@ -1,0 +1,26 @@
+{
+    "name": "Casual Conversation Pack",
+    "difficulty": "Sapphire",
+    "thumbnail": "/assets/packs thumbnails/Casual convo pack.png",
+    "gradient": "linear-gradient(0deg, #2979FF, #09005C)",
+    "levels": [
+        {
+            "name": "SPIDER DIABLO X",
+            "creator": "Lonhi",
+            "id": 150314947,
+            "points": 139.80
+        },
+        {
+            "name": "YOU DONT UNDERSTAND",
+            "creator": "nSlided",
+            "id": 108933956,
+            "points": 137.21
+        },
+        {
+            "name": "Huell Babineaux",
+            "creator": "BlanKTM",
+            "id": 148445178,
+            "points": 134.77
+        }
+    ]
+}
