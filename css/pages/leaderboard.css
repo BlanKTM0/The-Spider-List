@@ -97,5 +97,6 @@
 }
 
 .page-leaderboard .player {
-    margin-top: 2rem;
+    margin-top: 0;
+    padding: 3rem 0 2rem;
 }
