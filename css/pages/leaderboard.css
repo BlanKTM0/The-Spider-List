@@ -79,7 +79,7 @@
     table-layout: fixed;
 }
 .page-leaderboard .player .table tr td:not(:last-child) {
-    padding-right: 1rem;
+    padding-right: 2rem;
 }
 .page-leaderboard .player .table p,
 .page-leaderboard .player .table a {
