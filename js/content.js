@@ -167,23 +167,24 @@ export async function fetchLeaderboard() {
                     ? pack.levels
                     : [];
 
-                if (packLevels.length === 0) {
-                    return false;
-                }
+    return packLevels.every((packLevel) => {
+        const level = levelsById.get(String(packLevel.id));
 
-                return packLevels.every((packLevel) => {
-                    const level = levelsById.get(String(packLevel.id));
+        if (!level) {
+            return false;
+        }
 
-                    if (!level) {
-                        return false;
-                    }
+        const levelName = level.name.toLowerCase();
 
-                    return level.records.some(
-                        (record) =>
-                            record.user.toLowerCase() === user.toLowerCase() &&
-                            Number(record.percent) === 100
-                    );
-                });
+        return (
+            scores.completed.some(
+                (entry) => entry.level.toLowerCase() === levelName
+            ) ||
+            scores.verified.some(
+                (entry) => entry.level.toLowerCase() === levelName
+            )
+        );
+    });
             })
             .map((pack) => {
                 const basePoints = pack.levels.reduce(
