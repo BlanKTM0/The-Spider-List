@@ -1,15 +1,14 @@
 [
-   {
-        "role": "owner",
-        "name": "Aelaexaendaer",
-        "link": "https://www.youtube.com/@AelaexaendaerGD"
-    },
     {
-        "role": "admin",
+        "role": "owner",
         "name": "BlanKTM",
         "link": "https://www.youtube.com/@blanktm3274"
     },
-
+   {
+        "role": "admin",
+        "name": "Aelaexaendaer",
+        "link": "https://www.youtube.com/@AelaexaendaerGD"
+    },
     {
         "role": "admin",
         "name": "max528XDX",
