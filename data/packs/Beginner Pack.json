@@ -1,0 +1,43 @@
+{
+    "name": "Beginner Pack",
+    "difficulty": "Jumper",
+    "thumbnail": "/assets/packs thumbnails/Beginner Pack.png",
+    "gradient": "linear-gradient(0deg, #FF8FAB, #B83280)",
+    "levels": [
+        {
+            "name": "SpaceFunk",
+            "creator": "VIVATAIOLLUIE",
+            "id": 145154449,
+            "points": 27.55,
+            "thumbnail": null
+        },
+        {
+            "name": "Glowpilled",
+            "creator": "SnakeCat9",
+            "id": 144871511,
+            "points": 28.1,
+            "thumbnail": null
+        },
+        {
+            "name": "SpiderCrawlingUpLeg",
+            "creator": "GDChiken11",
+            "id": 108863458,
+            "points": 29.78,
+            "thumbnail": null
+        },
+        {
+            "name": "pajonk",
+            "creator": "max528XDX",
+            "id": 108661466,
+            "points": 31.48,
+            "thumbnail": null
+        },
+        {
+            "name": "Arth",
+            "creator": "Aelaexaendaer",
+            "id": 109881230,
+            "points": 32.05,
+            "thumbnail": null
+        }
+    ]
+}

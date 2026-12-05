@@ -1,0 +1,17 @@
+{
+    "id": 153161557,
+    "name": "black spikes",
+    "author": "kylelikesvr",
+    "creators": ["kylelikesvr"],
+    "verifier": "Mittens",
+    "verification": "https://youtu.be/Ia0PNqmEpJo",
+    "percentToQualify": "100",
+    "password": "68/100",
+    "records": [
+        {
+           "user": "k1nglert",
+           "percent": 100,
+           "hz": 1000
+        }
+    ]
+}
