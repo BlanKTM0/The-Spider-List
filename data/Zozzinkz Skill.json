@@ -87,6 +87,11 @@
             "user": "Evenshappen",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "TrashCanCollin",
+            "percent": 100,
+            "hz": 100
         }
     ]
 }

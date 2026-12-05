@@ -6,12 +6,17 @@
     "verifier": "Mittens",
     "verification": "https://youtu.be/Ia0PNqmEpJo",
     "percentToQualify": "100",
-    "password": "68/100",
+    "password": "74/100",
     "records": [
         {
            "user": "k1nglert",
            "percent": 100,
            "hz": 1000
+        },
+        {
+            "user": "andrewww",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }

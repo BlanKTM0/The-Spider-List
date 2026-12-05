@@ -42,6 +42,16 @@
             "user": "Elmeixs",
             "percent": 100,
             "hz": 60
+        },
+        {
+            "user": "TrashCanCollin",
+            "percent": 100,
+            "hz": 100
+        },
+        {
+            "user": "rogatek",
+            "percent": 100,
+            "hz": 144
         }
     ]
 }

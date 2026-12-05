@@ -37,6 +37,11 @@
             "user": "Lonhi",
             "percent": 100,
             "hz": 999
+        },
+        {
+            "user": "TrashCanCollin",
+            "percent": 100,
+            "hz": 100
         }
     ]
 }
