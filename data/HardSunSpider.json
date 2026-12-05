@@ -47,6 +47,11 @@
             "user": "TrashCanCollin",
             "percent": 100,
             "hz": 100
+        },
+        {
+            "user": "child",
+            "percent": 100,
+            "hz": 120
         }
     ]
 }
