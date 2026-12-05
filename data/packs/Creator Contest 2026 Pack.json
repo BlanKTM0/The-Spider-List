@@ -1,0 +1,36 @@
+{
+    "name": "Creator Contest 2026 Pack",
+    "difficulty": "Orbweaver",
+    "thumbnail": "/assets/packs thumbnails/CC 2026.png",
+    "gradient": "linear-gradient(0deg, #A8FF00, #00A83B)",
+    "levels": [
+        {
+            "name": "Creative Control ⭐️",
+            "creator": "APurpleSpider",
+            "id": 152639477,
+            "points": 25.36,
+            "thumbnail": null
+        },
+        {
+            "name": "THE HILLS HAVE SKIES ⏫️",
+            "creator": "Lonhi",
+            "id": 152152898,
+            "points": 25.91,
+            "thumbnail": null
+        },
+        {
+            "name": "Modern Art",
+            "creator": "JoeBeSlow",
+            "id": 152648194,
+            "points": 67.24,
+            "thumbnail": null
+        },
+        {
+            "name": "Whirligig",
+            "creator": "Evenshappen",
+            "id": 152346053,
+            "points": 117.15,
+            "thumbnail": null
+        }
+    ]
+}
