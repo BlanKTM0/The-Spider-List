@@ -137,6 +137,11 @@
             "user": "Nikita22030",
             "percent": 100,
             "hz": 360
+        },
+        {
+            "user": "TrashCanCollin",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }
