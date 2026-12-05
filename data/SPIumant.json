@@ -48,5 +48,10 @@
             "percent": 100,
             "hz": 100
         }
+        {
+                    "user": "rogatek",
+            "percent": 100,
+            "hz": 144
+        }
     ]
 }
