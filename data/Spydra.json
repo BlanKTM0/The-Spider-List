@@ -28,6 +28,11 @@
            "user": "k1nglert",
            "percent": 100,
            "hz": 500
+        },
+        {
+            "user": "TrashCanCollin",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }
