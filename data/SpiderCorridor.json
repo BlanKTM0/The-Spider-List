@@ -7,7 +7,7 @@
     "verifier": "max528XDX",
     "verification": "https://youtu.be/YGuw3FX8q14",
     "percentToQualify": 100,
-    "password": "68/100",
+    "password": "85/100",
     "records": [
         {
             "user": "kogut11",
@@ -89,6 +89,16 @@
            "user": "FvloFvli",
            "percent": 100,
            "hz": 1000
+        },
+        {
+            "user": "TrashCanCollin",
+            "percent": 100,
+            "hz": 100
+        },
+        {
+            "user": "Child",
+            "percent": 100,
+            "hz": 120
         }
     ]
 }

@@ -98,6 +98,11 @@
             "user": "groupnil",
             "percent": 100,
             "hz": 480
+        },
+        {
+            "user": "Nikita22030",
+            "percent": 100,
+            "hz": 360
         }
     ]
 }

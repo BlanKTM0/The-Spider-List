@@ -136,6 +136,11 @@
           "user": "APurpleSpider",
           "percent": 100,
           "hz": 60
+        },
+        {
+            "user": "TrashCanCollin",
+            "percent": 100,
+            "hz": 100
         }
     ]
 }
