@@ -147,6 +147,11 @@
             "user": "Child",
             "percent": 100,
             "hz": 120
+        },
+        {
+          "user": "That1Sevenum",
+          "percent": 100,
+          "hz": 330
         }
     ]
 }
