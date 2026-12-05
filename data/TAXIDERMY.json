@@ -6,7 +6,12 @@
     "verifier": "BlanKTM",
     "verification": "https://youtu.be/lzzVVGNZr2s",
     "percentToQualify": "100",
-    "password": "?/100",
+    "password": "5/100",
     "records": [
+        {
+            "user": "Lonhi",
+            "percent": 100,
+            "hz": 6769
+        }
     ]
 }
