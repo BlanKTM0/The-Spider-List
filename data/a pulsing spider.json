@@ -32,6 +32,11 @@
             "user": "Elmeixs",
             "percent": 100,
             "hz": 60
-        }
+        },
+                {
+            "user": "Child",
+            "percent": 100,
+            "hz": 120
+        },
     ]
 }
