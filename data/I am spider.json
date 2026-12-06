@@ -6,7 +6,7 @@
     "verifier": "andrewww",
     "verification": "https://youtu.be/qwP4jGvORXo?si=UfyIjSF3rR-ayOY5",
     "percentToQualify": "100",
-    "password": "30/100",
+    "password": "47/100",
     "records": [
         {
             "user": "k1nglert",
@@ -32,6 +32,11 @@
             "user": "Elmeixs",
             "percent": 100,
             "hz": 60
+        },
+                {
+            "user": "Child",
+            "percent": 100,
+            "hz": 120
         }
     ]
 }
