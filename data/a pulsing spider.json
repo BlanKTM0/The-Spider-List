@@ -37,6 +37,11 @@
             "user": "Child",
             "percent": 100,
             "hz": 120
+        },
+              {
+            "user": "Nikita22030",
+            "percent": 100,
+            "hz": 360
         }
     ]
 }
