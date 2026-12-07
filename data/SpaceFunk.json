@@ -88,6 +88,11 @@
           "user": "rogatek",
           "percent": 100,
           "hz": 144
+        },
+              {
+            "user": "Nikita22030",
+            "percent": 100,
+            "hz": 360
         }
     ]
 }
