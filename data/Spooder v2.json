@@ -6,7 +6,7 @@
     "verifier": "BlanKTM",
     "verification": "https://youtu.be/L5JeVWDqedE",
     "percentToQualify": "100",
-    "password": "87/100",
+    "password": "49/100",
     "records": [
         {
             "user": "Aelaexaendaer",
@@ -37,6 +37,11 @@
            "user": "k1nglert",
            "percent": 100,
            "hz": 1000
+        },
+        {
+            "user": "Lonhi",
+            "percent": 100,
+            "hz": 999
         }
     ]
 }
