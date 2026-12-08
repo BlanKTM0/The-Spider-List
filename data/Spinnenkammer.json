@@ -22,6 +22,16 @@
           "user": "TODO9999",
           "percent": 100,
           "hz": 1000
+        },
+              {
+            "user": "Nikita22030",
+            "percent": 100,
+            "hz": 360
+        },
+                {
+            "user": "Elmeixs",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }

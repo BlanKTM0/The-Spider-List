@@ -27,6 +27,11 @@
            "user": "Stirling",
            "percent": 100,
            "hz": 240
+        },
+                {
+            "user": "Elmeixs",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }

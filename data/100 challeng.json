@@ -6,7 +6,7 @@
     "verifier": "Tanner GD",
     "verification": "https://youtu.be/ECgDGJ7tRIA",
     "percentToQualify": "100",
-    "password": "75.5/100",
+    "password": "50/100",
     "records": [
         {
            "user": "k1nglert",
@@ -22,6 +22,11 @@
            "user": "BlanKTM",
            "percent": 100,
            "hz": 165
+        },
+        {
+            "user": "Lonhi",
+            "percent": 100,
+            "hz": 999
         }
     ]
 }
