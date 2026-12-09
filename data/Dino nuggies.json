@@ -42,6 +42,11 @@
           "user": "That1Sevnum",
           "percent": 100,
           "hz": 330
+        },
+                        {
+          "user": "APurpleSpider",
+          "percent": 100,
+          "hz": 60
         }
     ]
 }
