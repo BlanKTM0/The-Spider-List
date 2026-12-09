@@ -6,7 +6,7 @@
     "verifier": "TODO9999",
     "verification": "https://youtu.be/wTnrNS_TRQI",
     "percentToQualify": "100",
-    "password": "62/100",
+    "password": "32/100",
     "records": [
         {
            "user": "k1nglert",
@@ -57,6 +57,11 @@
             "user": "Nikita22030",
             "percent": 100,
             "hz": 360
+        },
+                        {
+          "user": "APurpleSpider",
+          "percent": 100,
+          "hz": 60
         }
     ]
 }
