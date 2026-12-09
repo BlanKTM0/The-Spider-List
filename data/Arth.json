@@ -6,7 +6,7 @@
     "verifier": "Aelaexaendaer",
     "verification": "https://youtu.be/wvmufDzt6eI",
     "percentToQualify": "100",
-    "password": "68/100",
+    "password": "52/100",
     "records": [
         {
             "user": "max528XDX",
@@ -71,6 +71,11 @@
             "percent": 100,
             "hz": 240
       
+        },
+                        {
+          "user": "APurpleSpider",
+          "percent": 100,
+          "hz": 60
         }
     ]
 }
