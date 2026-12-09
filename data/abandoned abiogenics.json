@@ -6,13 +6,18 @@
     "verifier": "nSlided",
     "verification": "https://youtu.be/jF1T-sLuPnc",
     "percentToQualify": "100",
-    "password": "63/100",
+    "password": "68/100",
     "records": [
         {
             "user": "BlanKTM",
             "link": "https://youtu.be/usZ7bHvlvWc?si=7HA6eF15RItc9gSs",
             "percent": 100,
             "hz": 120
+        },
+        {
+            "user": "Lonhi",
+            "percent": 100,
+            "hz": 999
         }
     ]
 }
