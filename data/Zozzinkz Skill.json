@@ -6,7 +6,7 @@
     "verifier": "GDChiken11",
     "verification": "https://youtu.be/QH-PG6c22S4",
     "percentToQualify": "100",
-    "password": "56/100",
+    "password": "58/100",
     "records": [
       {
         "user": "kogut11",
@@ -97,6 +97,11 @@
             "user": "Nikita22030",
             "percent": 100,
             "hz": 360
+        },
+         {
+             "user": "SnypixGmd",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
