@@ -7,7 +7,7 @@
     "verifier": "netfedex97",
     "verification": "https://youtu.be/LvK-3JRiLFk",
     "percentToQualify": 100,
-    "password": "85/100",
+    "password": "65/100",
     "records": [
         {
             "user": "Aelaexaendaer",
@@ -78,6 +78,11 @@
             "user": "Nikita22030",
             "percent": 100,
             "hz": 360
+        },
+        {
+             "user": "SnypixGmd",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
