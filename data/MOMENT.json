@@ -23,8 +23,10 @@
             "percent": 100,
             "hz": 100
         },
-            "user": "BlanKTM",
+                {
+             "user": "BlanKTM",
             "percent": 100,
             "hz": 240
+        }
     ]
 }
