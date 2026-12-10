@@ -6,7 +6,7 @@
     "verifier": "Aelaexaendaer",
     "verification": "https://www.youtube.com/watch?v=vLAsboCIfPc",
     "percentToQualify": 100,
-    "password": "52/100",
+    "password": "35/100",
     "records": [
         {
             "user": "kogut11",
@@ -34,6 +34,11 @@
             "user": "Evenshappen",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "Lonhi",
+            "percent": 100,
+            "hz": 999
         }
     ]
 }
