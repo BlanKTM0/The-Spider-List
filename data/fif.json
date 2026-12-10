@@ -8,5 +8,10 @@
     "percentToQualify": "100",
     "password": "?/100",
     "records": [
+                {
+           "user": "k1nglert",
+           "percent": 100,
+           "hz": 1000
+        }
     ]
 }
