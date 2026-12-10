@@ -6,7 +6,7 @@
     "verifier": "andrewww",
     "verification": "https://www.youtube.com/watch?v=FJD76ifnuKo",
     "percentToQualify": "100",
-    "password": "58/100",
+    "password": "52/100",
     "records": [
         {
            "user": "k1nglert",
@@ -38,15 +38,20 @@
             "percent": 100,
             "hz": 360
         },
-                {
+        {
             "user": "Child",
             "percent": 100,
             "hz": 120
         },
-                        {
+        {
           "user": "APurpleSpider",
           "percent": 100,
           "hz": 60
+        },
+        {
+            "user": "Lonhi",
+            "percent": 100,
+            "hz": 999
         }
     ]
 }
