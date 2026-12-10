@@ -7,7 +7,7 @@
     "verifier": "max528XDX",
     "verification": "https://youtu.be/YGuw3FX8q14",
     "percentToQualify": 100,
-    "password": "85/100",
+    "password": "79/100",
     "records": [
         {
             "user": "kogut11",
@@ -99,6 +99,11 @@
             "user": "Child",
             "percent": 100,
             "hz": 120
+        },
+        {
+            "user": "Lonhi",
+            "percent": 100,
+            "hz": 999
         }
     ]
 }
