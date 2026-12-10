@@ -6,7 +6,7 @@
     "verifier": "Gainia",
     "verification": "https://www.youtube.com/watch?v=rGpxVpjNXHg",
     "percentToQualify": "100",
-    "password": "70/100",
+    "password": "73/100",
     "records": [
         {
             "user": "max528XDX",
@@ -77,6 +77,11 @@
           "user": "APurpleSpider",
           "percent": 100,
           "hz": 60
+        },
+                        {
+             "user": "kicius347",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
