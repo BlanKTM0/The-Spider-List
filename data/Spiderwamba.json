@@ -6,7 +6,7 @@
     "verifier": "Crimsomoonight",
     "verification": "https://youtu.be/6nnVnmbb_TI?si=jh4C7D1cjjfXwcGF",
     "percentToQualify": "100",
-    "password": "42/100",
+    "password": "47/100",
     "records": [
          {
            "user": "BlanKTM",
@@ -42,6 +42,11 @@
            "user": "Tanner GD",
            "percent": 100,
            "hz": 240
+        },
+        {
+            "user": "Lonhi",
+            "percent": 100,
+            "hz": 999
         }
     ]
 }
