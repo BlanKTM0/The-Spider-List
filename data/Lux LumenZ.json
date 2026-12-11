@@ -6,7 +6,7 @@
     "verifier": "APurpleSpider",
     "verification": "https://youtu.be/2bwjfYjEh0Q?is=_Og4W9XHXFy0V1Ez",
     "percentToQualify": "100",
-    "password": "100/100",
+    "password": "87/100",
     "records": [
          {
             "user": "andrewww",
@@ -27,6 +27,11 @@
             "user": "Elmeixs",
             "percent": 100,
             "hz": 60
+        },
+        {
+            "user": "Lonhi",
+            "percent": 100,
+            "hz": 999
         }
     ]
 }

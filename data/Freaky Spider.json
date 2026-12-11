@@ -6,7 +6,7 @@
     "verifier": "max528XDX",
     "verification": "https://youtu.be/H8zTlDhsPPQ",
     "percentToQualify": "100",
-    "password": "61/100",
+    "password": "68/100",
     "records": [
         {
             "user": "kogut11",
@@ -69,6 +69,11 @@
             "user": "Nikita22030",
             "percent": 100,
             "hz": 360
+        },
+        {
+             "user": "SnypixGmd",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }

@@ -1,0 +1,20 @@
+{
+    "name": "White Girl Music Pack",
+    "difficulty": "Jumper",
+    "thumbnail": "/assets/packs thumbnails/white girl muscic.png",
+    "gradient": "linear-gradient(0deg, #FF8FAB, #B83280)",
+    "levels": [
+        {
+            "name": "California Grills",
+            "creator": "Lonhi",
+            "id": 151179869,
+            "points": 21.11
+        },
+        {
+            "name": "Party in the TSCL",
+            "creator": "APurpleSpider",
+            "id": 151148915,
+            "points": 32.63
+        }
+    ]
+}

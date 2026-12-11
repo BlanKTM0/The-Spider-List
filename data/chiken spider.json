@@ -6,7 +6,7 @@
     "verifier": "Therealfive",
     "verification": "https://youtu.be/c0HNga0tiN4?si=GB59fV3NRq3MxYv6",
     "percentToQualify": 100,
-    "password": "55/100",
+    "password": "78/100",
     "records": [
         {
             "user": "GDChiken11",
@@ -122,6 +122,11 @@
             "user": "TrashCanCollin",
             "percent": 100,
             "hz": 60
+        },
+                                {
+             "user": "SnypixGmd",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }

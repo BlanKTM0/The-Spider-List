@@ -6,7 +6,7 @@
     "verifier": "JaySucksAtGD",
     "verification": "https://youtu.be/REA0nA-LXoA?si=yeIypYgP4KSFE_Sv",
     "percentToQualify": 100,
-    "password": "61/100",
+    "password": "51/100",
     "records": [
         {
             "user": "Aelaexaendaer",
@@ -72,6 +72,11 @@
           "user": "That1Sevnum",
           "percent": 100,
           "hz": 330
+        },
+                                {
+             "user": "SnypixGmd",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }

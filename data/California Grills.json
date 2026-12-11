@@ -6,7 +6,7 @@
     "verifier": "Lonhi",
     "verification": "https://youtu.be/zZbvGIZv6v4",
     "percentToQualify": "100",
-    "password": "82/100",
+    "password": "81/100",
     "records": [
         {
            "user": "BansheeGD",
@@ -42,6 +42,11 @@
           "user": "APurpleSpider",
           "percent": 100,
           "hz": 60
+        },
+          {
+             "user": "SnypixGmd",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }

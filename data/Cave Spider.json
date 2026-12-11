@@ -6,7 +6,7 @@
     "verifier": "Evenshappen",
     "verification": "https://youtu.be/bugJuWKMvbc",
     "percentToQualify": 100,
-    "password": "56/100",
+    "password": "63/100",
     "records": [
         {
             "user": "andrewww",
@@ -27,6 +27,11 @@
            "user": "k1nglert",
            "percent": 100,
            "hz": 1000
+        },
+        {
+         "user": "Lonhi",
+         "percent": 100,
+         "hz": 999
         }
     ]
 }
