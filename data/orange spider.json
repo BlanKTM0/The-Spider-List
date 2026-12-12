@@ -39,10 +39,15 @@
             "hz": 240
       
         },
-                {
+           {
             "user": "Elmeixs",
             "percent": 100,
             "hz": 60
+        },
+          {
+            "user": "Nikita22030",
+            "percent": 100,
+            "hz": 360
         }
     ]
 }

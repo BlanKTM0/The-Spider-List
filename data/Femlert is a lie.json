@@ -27,6 +27,16 @@
             "user": "Elmeixs",
             "percent": 100,
             "hz": 60
+        },
+                {
+            "user": "Lonhi",
+            "percent": 100,
+            "hz": 999
+        },
+                                {
+            "user": "Nikita22030",
+            "percent": 100,
+            "hz": 360
         }
     ]
 }

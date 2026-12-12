@@ -6,7 +6,7 @@
     "verifier": "SnakeCat9",
     "verification": "https://youtu.be/bdZbb85HB24",
     "percentToQualify": 100,
-    "password": "65/100",
+    "password": "70/100",
     "records": [
       {
             "user": "Shroomber",
@@ -72,6 +72,16 @@
             "user": "Lonhi",
             "percent": 100,
             "hz": 999
+        },
+        {
+            "user": "Nikita22030",
+            "percent": 100,
+            "hz": 360
+        },
+         {
+             "user": "SnypixGmd",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }

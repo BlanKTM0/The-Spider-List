@@ -6,7 +6,7 @@
     "verifier": "Aelaexaendaer",
     "verification": "https://youtu.be/4q09uTMrXwA",
     "percentToQualify": "100",
-    "password": "45/100",
+    "password": "53/100",
     "records": [
         {
             "user": "0nlyOne",
@@ -78,6 +78,11 @@
             "user": "Nikita22030",
             "percent": 100,
             "hz": 360
+        },
+         {
+             "user": "SnypixGmd",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
