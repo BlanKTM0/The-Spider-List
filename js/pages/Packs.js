@@ -1,167 +1,184 @@
 
 import { fetchList } from '../content.js';
+import { score } from '../score.js';
+
 export default {
     template: `
         <main class="page-packs">
             <div class="packs-shell">
                 <div class="packs-content">
-                <div class="packs-header">
-                    <h1>Challenge Packs</h1>
-                    <p>Explore TSCL challenge packs!</p>
-                </div>
-
-                <div v-if="errors.length" class="packs-errors">
-                    <p v-for="error in errors">{{ error }}</p>
-                </div>
-
-                <div v-if="loading" class="packs-message">
-                    Loading packs...
-                </div>
-
-                <div v-else-if="packs.length === 0" class="packs-message">
-                    No packs available.
-                </div>
-
-                <section
-                    v-for="pack in packs"
-                    :key="pack.id"
-                    class="pack-card"
-                >
-                    <button
-                        class="pack-toggle"
-                        @click="togglePack(pack.id)"
-                        :aria-expanded="expandedPack === pack.id"
-                        :style="pack.gradient ? { background: pack.gradient } : {}"
->
-                        <img
-                        v-if="pack.thumbnail"
-                        class="pack-thumbnail"
-                        :src="pack.thumbnail"
-                        :alt="pack.name"
-                        />
-
-                        <div class="pack-heading">
-                            <h2>{{ pack.name }}</h2>
-                            <div class="pack-meta">
-                            <span v-if="pack.difficulty">
-                                {{ pack.difficulty }}
-                            </span>
-                            <span>{{ pack.levels.length }} levels</span>
-                            <span>{{ completionPointsFor(pack).toFixed(2) }} points</span>
-                        </div>
+                    <div class="packs-header">
+                        <h1>Challenge Packs</h1>
+                        <p>Explore TSCL challenge packs!</p>
                     </div>
 
-                    <span class="pack-chevron">
-                        {{ expandedPack === pack.id ? '−' : '+' }}
-                    </span>
-                    </button>
+                    <div v-if="errors.length" class="packs-errors">
+                        <p v-for="error in errors">{{ error }}</p>
+                    </div>
 
-                    <Transition name="pack-expand">
-                        <div
-                            v-if="expandedPack === pack.id"
-                            class="pack-levels-wrapper"
-                        >
-                            <div class="pack-levels">
-                           
-                        <div
-                            v-if="pack.levels.length === 0"
-                            class="pack-empty"
-                        >
-                            No levels in this pack yet.
-                        </div>
+                    <div v-if="loading" class="packs-message">
+                        Loading packs...
+                    </div>
 
-                        <div
-                            v-for="(level, index) in pack.levels"
-                            :key="level.id || level.name || index"
-                            class="pack-level"
-                        >
-                            <span class="pack-rank">
-                                {{ placementFor(level) }}
-                            </span>
+                    <div v-else-if="packs.length === 0" class="packs-message">
+                        No packs available.
+                    </div>
 
-                            <div class="pack-level-info">
-                                <strong>{{ level.name }}</strong>
-                                <span v-if="level.creator">
-                                    {{ level.creator }}
-                                </span>
-                                <span v-if="level.id">
-                                    ID: {{ level.id }}
-                                </span>
+                    <section
+                        v-for="pack in packs"
+                        :key="pack.id"
+                        class="pack-card"
+                    >
+                        <button
+                            class="pack-toggle"
+                            @click="togglePack(pack.id)"
+                            :aria-expanded="expandedPack === pack.id"
+                            :style="pack.gradient ? { background: pack.gradient } : {}"
+                        >
+                            <img
+                                v-if="pack.thumbnail"
+                                class="pack-thumbnail"
+                                :src="pack.thumbnail"
+                                :alt="pack.name"
+                            />
+
+                            <div class="pack-heading">
+                                <h2>{{ pack.name }}</h2>
+                                <div class="pack-meta">
+                                    <span v-if="pack.difficulty">
+                                        {{ pack.difficulty }}
+                                    </span>
+                                    <span>{{ pack.levels.length }} levels</span>
+                                    <span>{{ completionPointsFor(pack).toFixed(2) }} points</span>
+                                </div>
                             </div>
 
-                            <span class="pack-points">
-                                {{ (Number(level.points) || 0).toFixed(2) }} pts
+                            <span class="pack-chevron">
+                                {{ expandedPack === pack.id ? '−' : '+' }}
                             </span>
-                        </div>
-                        </div>
-                    </div>
-</Transition>
-                </section>
-            </div>
-        </div>
+                        </button>
 
-        <div class="packs-meta-container">
-            <div class="packs-meta">
-                <p><b>Packs heavily inspired by Old AREDL and the Layout List</b></p>
-                <br>
-                <hr>
-                <br>
-                <h3>About Packs</h3>
-                <br>
-                <p>
-                    Packs are a set of challenges chosen by TSCL staff that share common aspects like difficulty or theming
-                    with the exception joke packs.
-                </p>
-                <br><br>
-                <p>
-                    If you beat all the levels in a <b>pack</b> it'll be displayed in your leaderboard profile, along with
-                    the 20% bonus based on the combined point earnings of the challenges in the <b>pack</b>.
-                    Packs display the <b>total</b> amount of points, including the bonus.
-                </p>
-                <br><br>
-                <p>
-                    In case, of suggestions, please refer to the designated channel in our <b>Discord server</b>.
-                <b><hr></b>
-                <br>
-                <h3>Difficulty Tiers</h3>
-                <br>
-                <p>
-                    Sapphire = Packs with at least two (2) levels from the top 15.
-                    <br><br>
-                    Atrax = Packs with at least two (2) levels from top 15-30 range.
-                    <br><br>
-                    Goliath = Packs with at least two (2) levels from top 30-50 range.
-                    <br><br>
-                    Orbweaver = Packs with at least (2) levels from top 50-90 range.
-                    <br><br>
-                    Jumper = Packs with at least (2) levels from top 90-150 range.
-                </p>
+                        <Transition name="pack-expand">
+                            <div
+                                v-if="expandedPack === pack.id"
+                                class="pack-levels-wrapper"
+                            >
+                                <div class="pack-levels">
+                                    <div
+                                        v-if="pack.levels.length === 0"
+                                        class="pack-empty"
+                                    >
+                                        No levels in this pack yet.
+                                    </div>
+
+                                    <div
+                                        v-for="(level, index) in pack.levels"
+                                        :key="level.id || level.name || index"
+                                        class="pack-level"
+                                    >
+                                        <span class="pack-rank">
+                                            {{ placementFor(level) }}
+                                        </span>
+
+                                        <div class="pack-level-info">
+                                            <strong>{{ level.name }}</strong>
+                                            <span v-if="level.creator">
+                                                {{ level.creator }}
+                                            </span>
+                                            <span v-if="level.id">
+                                                ID: {{ level.id }}
+                                            </span>
+                                        </div>
+
+                                        <span class="pack-points">
+                                            {{ levelPointsFor(level).toFixed(2) }} pts
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </Transition>
+                    </section>
+                </div>
             </div>
-        </div>
-    </main>
+
+            <div class="packs-meta-container">
+                <div class="packs-meta">
+                    <p><b>Packs heavily inspired by Old AREDL and the Layout List</b></p>
+                    <br>
+                    <hr>
+                    <br>
+                    <h3>About Packs</h3>
+                    <br>
+                    <p>
+                        Packs are a set of challenges chosen by TSCL staff that share common aspects like difficulty or theming
+                        with the exception joke packs.
+                    </p>
+                    <br><br>
+                    <p>
+                        If you beat all the levels in a <b>pack</b> it'll be displayed in your leaderboard profile, along with
+                        the 20% bonus based on the combined point earnings of the challenges in the <b>pack</b>.
+                        Packs display the <b>total</b> amount of points, including the bonus.
+                    </p>
+                    <br><br>
+                    <p>
+                        In case of suggestions, please refer to the designated channel in our
+                        <b>Discord server</b>.
+                    </p>
+                    <hr>
+                    <br>
+                    <h3>Difficulty Tiers</h3>
+                    <br>
+                    <p>
+                        Sapphire = Packs with at least two (2) levels from the top 15.
+                        <br><br>
+                        Atrax = Packs with at least two (2) levels from top 15-30 range.
+                        <br><br>
+                        Goliath = Packs with at least two (2) levels from top 30-50 range.
+                        <br><br>
+                        Orbweaver = Packs with at least (2) levels from top 50-90 range.
+                        <br><br>
+                        Jumper = Packs with at least (2) levels from top 90-150 range.
+                    </p>
+                </div>
+            </div>
+        </main>
     `,
 
-data: () => ({
-    packs: [],
-    loading: true,
-    expandedPack: null,
-    errors: [],
-    placements: {},
-}),
+    data: () => ({
+        packs: [],
+        loading: true,
+        expandedPack: null,
+        errors: [],
+        placements: {},
+        levelPoints: {},
+    }),
 
     async mounted() {
         try {
             const list = await fetchList();
 
-if (Array.isArray(list)) {
-    this.placements = Object.fromEntries(
-        list
-            .map(([level], index) =>
-                level ? [String(level.id), index + 1] : null
-            )
-            .filter(Boolean)
-    );
-}
+            if (!Array.isArray(list)) {
+                throw new Error('Could not load the level list.');
+            }
+
+            this.placements = {};
+            this.levelPoints = {};
+
+            list.forEach(([level], index) => {
+                if (!level) return;
+
+                const id = String(level.id);
+                const rank = index + 1;
+
+                this.placements[id] = rank;
+
+                this.levelPoints[id] = score(
+                    rank,
+                    100,
+                    level.percentToQualify
+                );
+            });
+
             const response = await fetch('/data/packs/_packs.json');
 
             if (!response.ok) {
@@ -227,29 +244,33 @@ if (Array.isArray(list)) {
     },
 
     methods: {
-    togglePack(id) {
-        this.expandedPack =
-            this.expandedPack === id ? null : id;
-    },
+        togglePack(id) {
+            this.expandedPack =
+                this.expandedPack === id ? null : id;
+        },
 
-    pointsFor(pack) {
-        return pack.levels.reduce(
-            (total, level) => total + (Number(level.points) || 0),
-            0
-        );
-    },
+        levelPointsFor(level) {
+            return this.levelPoints[String(level.id)] || 0;
+        },
 
-    bonusFor(pack) {
-        return this.pointsFor(pack) * 0.20;
-    },
+        pointsFor(pack) {
+            return pack.levels.reduce(
+                (total, level) => total + this.levelPointsFor(level),
+                0
+            );
+        },
 
-    completionPointsFor(pack) {
-        return this.pointsFor(pack) + this.bonusFor(pack);
-    },
+        bonusFor(pack) {
+            return this.pointsFor(pack) * 0.20;
+        },
 
-    placementFor(level) {
-        const placement = this.placements[String(level.id)];
-        return placement ? `#${placement}` : '—';
+        completionPointsFor(pack) {
+            return this.pointsFor(pack) + this.bonusFor(pack);
+        },
+
+        placementFor(level) {
+            const placement = this.placements[String(level.id)];
+            return placement ? `#${placement}` : '—';
+        },
     },
-},
 };

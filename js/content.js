@@ -1,3 +1,4 @@
+
 import { round, score } from './score.js';
 
 /**
@@ -48,6 +49,10 @@ export async function fetchEditors() {
 
 export async function fetchLeaderboard() {
     const list = await fetchList();
+
+    if (!list) {
+        return [[], ['_list.json']];
+    }
 
     const scoreMap = {};
     const errs = [];
@@ -152,11 +157,17 @@ export async function fetchLeaderboard() {
         console.error('Failed to load packs:', error);
     }
 
-    // Match pack levels with the actual levels in the list
+    // Match pack levels with actual levels in the list
     const levelsById = new Map(
         list
             .filter(([level]) => level)
-            .map(([level]) => [String(level.id), level])
+            .map(([level], index) => [
+                String(level.id),
+                {
+                    ...level,
+                    rank: index + 1,
+                },
+            ])
     );
 
     // Check completed packs for each player
@@ -167,7 +178,7 @@ export async function fetchLeaderboard() {
                     ? pack.levels
                     : [];
 
-                return packLevels.every((packLevel) => {
+                return packLevels.length > 0 && packLevels.every((packLevel) => {
                     const level = levelsById.get(String(packLevel.id));
 
                     if (!level) {
@@ -187,8 +198,23 @@ export async function fetchLeaderboard() {
                 });
             })
             .map((pack) => {
+                // Calculate points using each level's current list placement
                 const basePoints = pack.levels.reduce(
-                    (total, level) => total + (Number(level.points) || 0),
+                    (total, packLevel) => {
+                        const level = levelsById.get(String(packLevel.id));
+
+                        if (!level) {
+                            return total;
+                        }
+
+                        const currentPoints = score(
+                            level.rank,
+                            100,
+                            level.percentToQualify
+                        );
+
+                        return total + currentPoints;
+                    },
                     0
                 );
 
