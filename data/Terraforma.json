@@ -6,7 +6,7 @@
     "verifier": "EndGrain",
     "verification": "https://youtu.be/HgSBLm5zex4",
     "percentToQualify": 100,
-    "password": "73/100",
+    "password": "55/100",
     "records": [
         {
             "user": "kogut11",
@@ -68,10 +68,15 @@
             "percent": 100,
             "hz": 240
         },
-                                {
+        {
             "user": "Nikita22030",
             "percent": 100,
             "hz": 360
+        },
+        {
+          "user": "APurpleSpider",
+          "percent": 100,
+          "hz": 60
         }
     ]      
 }
