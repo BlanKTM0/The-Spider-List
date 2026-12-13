@@ -6,7 +6,7 @@
     "verifier": "APurpleSpider",
     "verification": "https://youtu.be/ZdTizhBb1ZM?is=niI7Out6Hq_XLbvR",
     "percentToQualify": "100",
-    "password": "73/100",
+    "password": "77/100",
     "records": [
         {
            "user": "k1nglert",
@@ -22,6 +22,11 @@
            "user": "BlanKTM",
            "percent": 100,
            "hz": 165
+        },
+        {
+             "user": "SnypixGmd",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
