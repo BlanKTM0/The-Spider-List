@@ -6,7 +6,7 @@
     "verifier": "Crimsomoonight",
     "verification": "https://youtu.be/6nnVnmbb_TI?si=jh4C7D1cjjfXwcGF",
     "percentToQualify": "100",
-    "password": "47/100",
+    "password": "57/100",
     "records": [
          {
            "user": "BlanKTM",
@@ -52,6 +52,11 @@
             "user": "Nikita22030",
             "percent": 100,
             "hz": 360
+        },
+        {
+             "user": "SnypixGmd",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
