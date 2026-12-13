@@ -6,7 +6,7 @@
     "verifier": "Child",
     "verification": "https://www.youtube.com/watch?v=6ZXAOSNYlEk",
     "percentToQualify": "100",
-    "password": "56/100",
+    "password": "63/100",
     "records": [
                 {
             "user": "andrewww",
@@ -42,6 +42,11 @@
             "user": "Mittens",
             "percent": 100,
             "hz": 60
+        },
+        {
+             "user": "SnypixGmd",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
