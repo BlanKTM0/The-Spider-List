@@ -16,7 +16,6 @@ For the packs themselves:
             "name": "",
             "creator": "",
             "id": ,
-            "points": 
         }
     ]
 }
