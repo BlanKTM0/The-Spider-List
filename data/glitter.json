@@ -37,6 +37,11 @@
            "user": "k1nglert",
            "percent": 100,
            "hz": 1000
+        },
+          {
+            "user": "Nikita22030",
+            "percent": 100,
+            "hz": 360
         }
     ]
 }
