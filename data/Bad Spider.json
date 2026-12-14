@@ -6,7 +6,7 @@
     "verifier": "andrewww",
     "verification": "https://youtu.be/ekA0cYbNomw?si=QpNnb6NfnomvJKC_",
     "percentToQualify": "100",
-    "password": "61/100",
+    "password": "71/100",
     "records": [
         {
             "user": "BlanKTM",
@@ -22,6 +22,11 @@
             "user": "Lonhi",
             "percent": 100,
             "hz": 999
+        },
+         {
+            "user": "Nikita22030",
+            "percent": 100,
+            "hz": 360
         }
     ]
 }
