@@ -6,7 +6,7 @@
     "verifier": "Evenshappen",
     "verification": "https://youtu.be/8udiGSWvjFM",
     "percentToQualify": 100,
-    "password": "55/100",
+    "password": "58/100",
     "records": [
         {
             "user": "Aelaexaendaer",
@@ -42,6 +42,11 @@
             "user": "Nikita22030",
             "percent": 100,
             "hz": 360
+        },
+       {
+           "user": "Tanner GD",
+           "percent": 100,
+           "hz": 240
         }
     ]
 }
