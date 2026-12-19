@@ -6,7 +6,12 @@
     "verifier": "Alea",
     "verification": "https://youtu.be/nIhprS8fMPg",
     "percentToQualify": "100",
-    "password": "?/100",
+    "password": "50/100",
     "records": [
+         {
+           "user": "BlanKTM",
+           "percent": 100,
+           "hz": 240
+        }
     ]
 }
