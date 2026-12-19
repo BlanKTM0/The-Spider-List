@@ -6,7 +6,12 @@
     "verifier": "Evenshappen",
     "verification": "https://youtu.be/KDcNiX1Du9g ",
     "percentToQualify": "100",
-    "password": "?/100",
+    "password": "60/100",
     "records": [
+        {
+           "user": "BlanKTM",
+           "percent": 100,
+           "hz": 240
+        }
     ]
 }
