@@ -6,7 +6,7 @@
     "verifier": "Tanner GD",
     "verification": "https://youtu.be/GD7sv6vyS78",
     "percentToQualify": "100",
-    "password": "74/100",
+    "password": "77/100",
     "records": [
         {
             "user": "andrewww",
@@ -48,6 +48,11 @@
             "user": "Nikita22030",
             "percent": 100,
             "hz": 360
+        },
+        {
+            "user": "Kiyoshii36",
+            "percent": 100,
+            "hz": 90
         }
     ]
 }
