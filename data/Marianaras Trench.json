@@ -7,7 +7,7 @@
     "verifier": "JaySucksAtGD",
     "verification": "https://youtu.be/QtvoaHmS3UA?si=NGQ9dbnpkewK4xYI",
     "percentToQualify": 100,
-    "password": "85/100",
+    "password": "43/100",
     "records": [
         {
             "user": "Aelaexaendaer",
@@ -63,6 +63,11 @@
             "user": "BlanKTM",
             "percent": 100,
             "hz": 165
+        },
+        {
+           "user": "Tanner GD",
+           "percent": 100,
+           "hz": 480
         }
     ]
 }
