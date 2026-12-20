@@ -17,6 +17,11 @@
          "user": "Lonhi",
          "percent": 100,
          "hz": 999
+        },
+        {
+           "user": "BlanKTM",
+           "percent": 100,
+           "hz": 240
         }
     ]
 }
