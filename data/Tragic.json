@@ -6,7 +6,7 @@
     "verifier": "rogatek",
     "verification": "https://youtu.be/PAjTS6JycXg",
     "percentToQualify": "100",
-    "password": "67/100",
+    "password": "34/100",
     "records": [
         {
            "user": "k1nglert",
@@ -72,6 +72,11 @@
             "user": "Nikita22030",
             "percent": 100,
             "hz": 360
+        },
+        {
+            "user": "Kiyoshii36",
+            "percent": 100,
+            "hz": 90
         }
     ]
 }
