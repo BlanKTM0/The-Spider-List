@@ -1,12 +1,12 @@
 {
-    "id": 153248614,
+    "id": 154265658,
     "name": "PurpleSpider Da Goat",
     "author": "k1nglert",
     "creators": [],
     "verifier": "k1nglert",
     "verification": "https://www.youtube.com/watch?v=86-lTe4VkNA",
     "percentToQualify": "100",
-    "password": "76/100",
+    "password": "88/100",
     "records": [
         {
            "user": "andrewww",
@@ -17,6 +17,11 @@
            "user": "Lonhi",
            "percent": 100,
            "hz": 999
+        },
+        {
+            "user": "APurpleSpider",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }
