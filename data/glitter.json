@@ -6,7 +6,7 @@
     "verifier": "rogatek",
     "verification": "https://youtu.be/V68blf9S0OA",
     "percentToQualify": "100",
-    "password": "78/100",
+    "password": "82/100",
     "records": [
         {
             "user": "andrewww",
@@ -42,6 +42,11 @@
             "user": "Nikita22030",
             "percent": 100,
             "hz": 360
+        },
+        {
+            "user": "APurpleSpider",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }
