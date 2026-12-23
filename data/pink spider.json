@@ -6,7 +6,7 @@
     "verifier": "TODO9999",
     "verification": "https://youtu.be/yiJhZ3a7A-c",
     "percentToQualify": "100",
-    "password": "59/100",
+    "password": "65/100",
     "records": [
         {
            "user": "andrewww",
@@ -47,6 +47,11 @@
              "user": "SnypixGmd",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "Kiyoshii36",
+            "percent": 100,
+            "hz": 90
         }
     ]
 }
