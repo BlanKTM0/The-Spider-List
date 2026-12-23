@@ -7,7 +7,7 @@
     "verifier": "Shroomber",
     "verification": "https://m.youtube.com/watch?v=A9yrEypii_g",
     "percentToQualify": 100,
-    "password": "65/100",
+    "password": "67/100",
     "records": [
         {
             "user": "Aelaexaendaer",
@@ -161,6 +161,11 @@
             "user": "Kiyoshii36",
             "percent": 100,
             "hz": 90
+        },
+        {
+          "user": "Briazare",
+          "percent": 100,
+          "hz": 120
         }
     ]
 }
