@@ -6,7 +6,7 @@
     "verifier": "k1nglert",
     "verification": "https://www.youtube.com/watch?v=pOjVeRqvF4Y",
     "percentToQualify": "100",
-    "password": "63/100",
+    "password": "54/100",
     "records": [
          {
            "user": "BlanKTM",
@@ -17,6 +17,11 @@
            "user": "Tanner GD",
            "percent": 100,
            "hz": 480
+        },
+        {
+          "user": "APurpleSpider",
+          "percent": 100,
+          "hz": 60
         }
     ]
 }
