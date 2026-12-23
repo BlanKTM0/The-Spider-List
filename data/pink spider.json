@@ -52,6 +52,11 @@
             "user": "Kiyoshii36",
             "percent": 100,
             "hz": 90
+        },
+        {
+          "user": "APurpleSpider",
+          "percent": 100,
+          "hz": 60
         }
     ]
 }
