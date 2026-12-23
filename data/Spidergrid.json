@@ -6,7 +6,7 @@
     "verifier": "Alea",
     "verification": "https://youtu.be/nIhprS8fMPg",
     "percentToQualify": "100",
-    "password": "45/100",
+    "password": "50/100",
     "records": [
         {
            "user": "k1nglert",
@@ -17,6 +17,11 @@
            "user": "BlanKTM",
            "percent": 100,
            "hz": 240
+        },
+        {
+          "user": "APurpleSpider",
+          "percent": 100,
+          "hz": 60
         }
     ]
 }
