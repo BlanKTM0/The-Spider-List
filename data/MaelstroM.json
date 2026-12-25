@@ -6,7 +6,12 @@
     "verifier": "APurpleSpider",
     "verification": "https://youtu.be/Nq0IYLD3FbU?is=tJRESlFvRbul6lbb",
     "percentToQualify": "100",
-    "password": "?/100",
+    "password": "5/100",
     "records": [
-]
+        {
+           "user": "k1nglert",
+           "percent": 100,
+           "hz": 1000
+        }
+    ]
 }
