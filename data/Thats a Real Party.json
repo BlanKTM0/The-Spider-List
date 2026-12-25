@@ -6,7 +6,7 @@
     "verifier": "Gainia",
     "verification": "https://www.youtube.com/watch?v=rGpxVpjNXHg",
     "percentToQualify": "100",
-    "password": "71/100",
+    "password": "78/100",
     "records": [
         {
             "user": "max528XDX",
@@ -92,6 +92,11 @@
            "user": "Tanner GD",
            "percent": 100,
            "hz": 480
+        },
+        {
+           "user": "Visualis",
+           "percent": 100,
+           "hz": 144
         }
     ]
 }
