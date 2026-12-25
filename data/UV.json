@@ -6,7 +6,7 @@
     "verifier": "VIVATAIOLLUIE",
     "verification": "https://www.youtube.com/watch?v=O2SIK3sDBPI",
     "percentToQualify": 100,
-    "password": "50/100",
+    "password": "64/100",
     "records": [
       {
             "user": "Shroomber",
@@ -62,6 +62,11 @@
             "user": "Nikita22030",
             "percent": 100,
             "hz": 360
+        },
+        {
+           "user": "Briazare",
+           "percent": 100,
+           "hz": 120
         }
     ]
 }
