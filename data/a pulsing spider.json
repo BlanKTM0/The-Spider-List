@@ -6,7 +6,7 @@
     "verifier": "kylelikesvr",
     "verification": "https://youtu.be/Ukrrfb_YwcE?si=qRO-AKCptTeZldiq",
     "percentToQualify": "100",
-    "password": "49/100",
+    "password": "60/100",
     "records": [
         {
            "user": "k1nglert",
@@ -62,6 +62,11 @@
            "user": "Tanner GD",
            "percent": 100,
            "hz": 480
+        },
+        {
+           "user": "Briazare",
+           "percent": 100,
+           "hz": 120
         }
     ]
 }
