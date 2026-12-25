@@ -6,7 +6,7 @@
     "verifier": "Aelaexaendaer",
     "verification": "https://youtu.be/bhLZx7RruSo",
     "percentToQualify": 100,
-    "password": "67/100",
+    "password": "58/100",
     "records": [
         {
             "user": "Shroomber",
@@ -82,6 +82,11 @@
              "user": "SnypixGmd",
             "percent": 100,
             "hz": 240
+        },
+        {
+           "user": "Briazare",
+           "percent": 100,
+           "hz": 120
         }
     ]
 }
