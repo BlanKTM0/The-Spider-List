@@ -6,7 +6,7 @@
     "verifier": "kylelikesvr",
     "verification": "https://youtu.be/cyuMGGVWNrY",
     "percentToQualify": "100",
-    "password": "93/100",
+    "password": "83/100",
     "records": [
         {
           "user": "APurpleSpider",
@@ -32,6 +32,11 @@
             "user": "Child",
             "percent": 100,
             "hz": 120
+        },
+        {
+           "user": "k1nglert",
+           "percent": 100,
+           "hz": 1000
         }
     ]
 }
