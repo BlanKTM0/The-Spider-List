@@ -7,7 +7,7 @@
     "verifier": "max528XDX",
     "verification": "https://youtu.be/YGuw3FX8q14",
     "percentToQualify": 100,
-    "password": "71/100",
+    "password": "69/100",
     "records": [
         {
             "user": "kogut11",
@@ -119,6 +119,11 @@
           "user": "APurpleSpider",
           "percent": 100,
           "hz": 60
+        },
+        {
+           "user": "Briazare",
+           "percent": 100,
+           "hz": 120
         }
     ]
 }
