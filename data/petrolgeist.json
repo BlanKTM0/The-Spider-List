@@ -6,8 +6,12 @@
     "verifier": "Briazare",
     "verification": "https://youtu.be/bZC4CcERZXU?si=q9rHu8ZJzwsDwqe7",
     "percentToQualify": "100",
-    "password": "?/100",
+    "password": "64/100",
     "records": [
-
+        {
+           "user": "k1nglert",
+           "percent": 100,
+           "hz": 1000
+        }
     ]
   }
