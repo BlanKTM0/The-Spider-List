@@ -124,6 +124,11 @@
            "user": "Briazare",
            "percent": 100,
            "hz": 120
+        },
+        {
+           "user": "Kolbert618",
+           "percent": 100,
+           "hz": 60
         }
     ]
 }
