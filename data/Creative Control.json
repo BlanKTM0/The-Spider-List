@@ -6,7 +6,7 @@
     "verifier": "APurpleSpider",
     "verification": "https://youtu.be/Yntzdd7nJaU?is=PlG9iOxZJTAvoGE6",
     "percentToQualify": "100",
-    "password": "94/100",
+    "password": "83/100",
     "records": [
         {
             "user": "kylelikesvr",
@@ -67,6 +67,11 @@
            "user": "Kolbert618",
            "percent": 100,
            "hz": 60
+        },
+        {
+           "user": "Briazare",
+           "percent": 100,
+           "hz": 120
         }
     ]
 }
