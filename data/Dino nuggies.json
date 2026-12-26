@@ -43,15 +43,20 @@
           "percent": 100,
           "hz": 330
         },
-                        {
+        {
           "user": "APurpleSpider",
           "percent": 100,
           "hz": 60
         },
-                                {
+        {
              "user": "SnypixGmd",
             "percent": 100,
             "hz": 240
+        },
+        {
+           "user": "dashdudecool",
+           "percent": 100,
+           "hz": 360
         }
     ]
 }
