@@ -72,6 +72,11 @@
            "user": "Briazare",
            "percent": 100,
            "hz": 120
+        },
+        {
+           "user": "dashdudecool",
+           "percent": 100,
+           "hz": 360
         }
     ]
 }
