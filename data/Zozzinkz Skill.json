@@ -93,7 +93,7 @@
             "percent": 100,
             "hz": 100
         },
-                        {
+        {
             "user": "Nikita22030",
             "percent": 100,
             "hz": 360
@@ -102,6 +102,11 @@
              "user": "SnypixGmd",
             "percent": 100,
             "hz": 240
+        },
+        {
+           "user": "MaTaN143",
+           "percent": 100,
+           "hz": 360
         }
     ]
 }
