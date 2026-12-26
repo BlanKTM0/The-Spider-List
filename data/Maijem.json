@@ -6,8 +6,13 @@
     "verifier": "Kiyoshii36",
     "verification": "https://youtu.be/UpE6ka3D_Dc",
     "percentToQualify": "100",
-    "password": "?/100",
+    "password": "40/100",
     "records": [
+        {
+           "user": "dashdudecool",
+           "percent": 100,
+           "hz": 360
+        }
 
     ]
   }
