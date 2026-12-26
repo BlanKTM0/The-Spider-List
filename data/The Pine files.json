@@ -6,8 +6,13 @@
     "verifier": "APurpleSpider",
     "verification": "https://youtu.be/RFNsnkEBgZA?is=VOzB5N1DsiQB0I22",
     "percentToQualify": "100",
-    "password": "?/100",
+    "password": "50/100",
     "records": [
+        {
+           "user": "dashdudecool",
+           "percent": 100,
+           "hz": 360
+        }
       
     ]
 }
