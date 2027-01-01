@@ -6,7 +6,7 @@
     "verifier": "Briazare",
     "verification": "https://youtu.be/bZC4CcERZXU?si=q9rHu8ZJzwsDwqe7",
     "percentToQualify": "100",
-    "password": "74/100",
+    "password": "67/100",
     "records": [
         {
            "user": "k1nglert",
@@ -24,9 +24,14 @@
            "hz": 240
         },
         {
-        "user": "cybersekk",
-           "percent": 100,
-           "hz": 60
+            "user": "cybersekk",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "noobgmd",
+            "percent": 100,
+            "hz": 120
         }
     ]
 }
