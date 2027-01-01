@@ -7,7 +7,7 @@
     "verifier": "Therealfive",
     "verification": "https://youtu.be/JJTMAJZUSvo?si=rN9G8C6VtbKR-i2N",
     "percentToQualify": 100,
-    "password": "57/100",
+    "password": "61/100",
     "records": [
         {
             "user": "Aelaexaendaer",
@@ -80,6 +80,11 @@
              "user": "SnypixGmd",
             "percent": 100,
             "hz": 240
+        },
+        {
+           "user": "Briazare",
+           "percent": 100,
+           "hz": 120
         }
     ]
 }
